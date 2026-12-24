@@ -340,13 +340,19 @@ pub fn posix_colon_dependency_paths_resolve_from_their_package_test() {
 }
 
 @target(erlang)
+const limit_in_seconds = 600
+
+@target(erlang)
+const gleeunit_timeout_scale = 10
+
+@target(erlang)
 pub type LimitedTest {
-  Timeout(seconds: Int, run: fn() -> Nil)
+  Timeout(unscaled_seconds: Int, run: fn() -> Nil)
 }
 
 @target(erlang)
 pub fn all_three_package_graphs_match_an_independent_reachability_reference_test_() {
-  Timeout(60, check_all_graphs)
+  Timeout(limit_in_seconds / gleeunit_timeout_scale, check_all_graphs)
 }
 
 @target(javascript)
