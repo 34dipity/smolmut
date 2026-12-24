@@ -16,7 +16,7 @@ Development snapshots are unsupported.
 ## Reporting a vulnerability
 
 To report a vulnerability, email [security@yasunobu.dev](mailto:security@yasunobu.dev).
-You can also use [GitHub's private reporting form](https://github.com/P4suta/smolmut/security/advisories/new).
+You can also use [GitHub's private reporting form](https://github.com/34dipity/smolmut/security/advisories/new).
 Keep vulnerability details out of public issues.
 Include affected versions, impact, and a minimal reproduction without real secrets.
 You should receive an acknowledgement within seven days.
