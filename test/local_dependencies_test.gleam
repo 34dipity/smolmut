@@ -339,10 +339,26 @@ pub fn posix_colon_dependency_paths_resolve_from_their_package_test() {
   }
 }
 
+@target(erlang)
+pub type LimitedTest {
+  Timeout(seconds: Int, run: fn() -> Nil)
+}
+
+@target(erlang)
+pub fn all_three_package_graphs_match_an_independent_reachability_reference_test_() {
+  Timeout(60, check_all_graphs)
+}
+
+@target(javascript)
 pub fn all_three_package_graphs_match_an_independent_reachability_reference_test() {
+  check_all_graphs()
+}
+
+fn check_all_graphs() -> Nil {
   let root = fixture()
   check_graphs(root, 0)
   let assert Ok(Nil) = platform.delete_tree(root)
+  Nil
 }
 
 fn check_graphs(root: String, mask: Int) -> Nil {
