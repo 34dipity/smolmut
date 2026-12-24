@@ -4,12 +4,12 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/P4suta/smolmut.git"
+    "url": "git+https://github.com/34dipity/smolmut.git"
   },
   "bugs": {
-    "url": "https://github.com/P4suta/smolmut/issues"
+    "url": "https://github.com/34dipity/smolmut/issues"
   },
-  "homepage": "https://github.com/P4suta/smolmut#readme",
+  "homepage": "https://github.com/34dipity/smolmut#readme",
   "scripts": {
     "vendor:mte": "node scripts/vendor-mte.mjs",
     "test:report-schema": "node scripts/check-schema.mjs",
