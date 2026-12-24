@@ -4,7 +4,7 @@
 name = "smolmut"
 summary = "Mutation testing for Gleam through a library and CLI"
 install = """
-git clone https://github.com/P4suta/smolmut.git
+git clone https://github.com/34dipity/smolmut.git
 cd smolmut
 mise run bootstrap"""
 usage = "mise x -- gleam run -m smolmut -- --help"

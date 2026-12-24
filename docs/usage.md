@@ -15,7 +15,7 @@ The current package version is 0.1.0.
 Clone the source repository and install its pinned development tools:
 
 ```sh
-git clone https://github.com/P4suta/smolmut.git
+git clone https://github.com/34dipity/smolmut.git
 cd smolmut
 mise run bootstrap
 ```
@@ -131,7 +131,7 @@ The library emits no annotations or terminal output.
 Clone the repository to work on its implementation:
 
 ```sh
-git clone https://github.com/P4suta/smolmut.git
+git clone https://github.com/34dipity/smolmut.git
 cd smolmut
 mise install
 ```

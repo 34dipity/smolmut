@@ -29,7 +29,7 @@ internal_modules = [
 
 description = "Mutation testing for Gleam across Erlang, Node, Deno, and Bun"
 licences = ["MIT", "Apache-2.0"]
-repository = { type = "github", user = "P4suta", repo = "smolmut" }
+repository = { type = "github", user = "34dipity", repo = "smolmut" }
 
 [[documentation.pages]]
 title = "Library API"
